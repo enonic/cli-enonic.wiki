@@ -6,3 +6,4 @@ To release, please do the following:
 * Build the release with `goreleaser --rm-dist`
 * Create the changelog with the release-tool, generate-changelog
 * Update the release with correct changelog in GitHub
+* Test the release by upgrading your local copy with scoop, brew or installing the Linux distro
